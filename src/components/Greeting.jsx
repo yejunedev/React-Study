@@ -1,16 +1,10 @@
 
-function Greeting({name, age}){
+function Greeting({isLoggedIn}){
     return (
-        <>
-            <h1>
-                Hello, {name}! you are {age} years old.
-            </h1>
-        </>
-    );
+        <h1>
+            {isLoggedIn ? "Welcome back!" : "Please sign in."}
+        </h1>
+    )
 }
-
-Greeting.defaultProps = {
-    name: "Guest",
-};
 
 export default Greeting;
